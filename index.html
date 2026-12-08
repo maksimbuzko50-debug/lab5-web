@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №5</title>
+  <link rel="stylesheet" href="https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.ico">
+</head>
+<body>
+
+  <header class="top">
+    <a href="#home" class="logo">Green<span>.</span>Lab</a>
+    <nav>
+      <a href="#home">Головна</a>
+      <a href="#form">Вхід</a>
+      <a href="#gallery">Графіка</a>
+      <a href="#palette">Палітра</a>
+      <a href="#icons">Іконки та SVG</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-photo">
+      <img src="img/photo1.jpg" alt="Фото">
+      <div class="badge">Web<br>Fonts</div>
+    </div>
+    <div class="hero-text">
+      <p class="eyebrow">ВЕБ-ДИЗАЙН / 2026</p>
+      <h1>Шрифти <span>для вебу</span></h1>
+      <p class="lead">Лабораторна робота №5. Підключення шрифтів Pacifico та Nunito через @font-face, іконковий шрифт Line Awesome і редагування SVG-коду.</p>
+      <a href="#icons" class="btn">Переглянути роботу →</a>
+    </div>
+  </section>
+
+  <section id="form" class="section">
+    <p class="eyebrow center">01 — FIGMA МАКЕТ</p>
+    <h2>Форма <span>авторизації</span></h2>
+    <p class="sub">Макет, створений у Figma, перенесено у вебсторінку</p>
+
+    <div class="form-frame">
+      <form class="card-form">
+        <p class="eyebrow">WELCOME BACK</p>
+        <h3>Sign In</h3>
+        <p class="small">Введіть дані для входу в обліковий запис</p>
+
+        <label>Email</label>
+        <input type="email" placeholder="example@mail.com">
+
+        <label>Password</label>
+        <input type="password" placeholder="••••••••">
+
+        <button type="button" class="btn full">Sign In</button>
+        <a href="#form" class="forgot">Forgot password?</a>
+      </form>
+    </div>
+  </section>
+
+  <section id="gallery" class="section soft">
+    <p class="eyebrow center">02 — GRAPHIC ELEMENTS</p>
+    <h2>Світ <span>графіки</span></h2>
+    <p class="sub">Графічні файли різних форматів</p>
+
+    <div class="cards">
+      <article class="card">
+        <div class="pic"><img src="img/photo1.jpg" alt="JPG"></div>
+        <p class="num">01 / JPG</p>
+        <h4>Растрове зображення</h4>
+        <p class="small">Фотографія з текстом</p>
+      </article>
+
+      <article class="card">
+        <div class="pic"><img src="img/photo_2026.png" alt="PNG"></div>
+        <p class="num">02 / PNG</p>
+        <h4>Прозорий фон</h4>
+        <p class="small">Вирізаний об'єкт без фону</p>
+      </article>
+
+      <article class="card">
+        <div class="pic"><img src="img/svg.svg" alt="SVG"></div>
+        <p class="num">03 / SVG</p>
+        <h4>Векторна графіка</h4>
+        <p class="small">Фігури з Method Draw</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="palette" class="section">
+    <p class="eyebrow center">03 — COLOR SCHEME</p>
+    <h2>Колірна <span>гармонія</span></h2>
+    <p class="sub">Палітра, підібрана в Adobe Color</p>
+
+    <div class="swatches">
+      <div class="swatch" style="background:#1F4E3D;color:#fff"><b>#1F4E3D</b><small>Основний</small></div>
+      <div class="swatch" style="background:#7FB89A"><b>#7FB89A</b><small>Акцент</small></div>
+      <div class="swatch" style="background:#E4F1E9;border:1px solid #7FB89A"><b>#E4F1E9</b><small>Фон</small></div>
+      <div class="swatch" style="background:#CBD8B0"><b>#CBD8B0</b><small>Додатковий</small></div>
+      <div class="swatch" style="background:#F2E8CF"><b>#F2E8CF</b><small>Світлий</small></div>
+    </div>
+  </section>
+
+  <section id="icons" class="section soft">
+    <p class="eyebrow center">04 — ICONS &amp; SVG</p>
+    <h2>Іконки та <span>векторний елемент</span></h2>
+    <p class="sub">Іконковий шрифт Line Awesome та власноруч змінений SVG-код</p>
+
+    <div class="icon-cards">
+      <div class="icon-card">
+        <i class="las la-font icon-item"></i>
+        <h4>Шрифти</h4>
+        <p class="small">Pacifico для логотипу та Nunito для основного тексту</p>
+      </div>
+      <div class="icon-card">
+        <i class="las la-leaf icon-item"></i>
+        <h4>Кольори</h4>
+        <p class="small">Зелена палітра в кнопках, картках і заголовках</p>
+      </div>
+      <div class="icon-card">
+        <i class="las la-mobile-alt icon-item"></i>
+        <h4>Адаптивність</h4>
+        <p class="small">Сторінка зручно відкривається на комп'ютері й телефоні</p>
+      </div>
+    </div>
+
+    <div class="svg-demo">
+      <svg width="96" height="96" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+        <rect x="4" y="4" width="56" height="56" rx="18" fill="#E4F1E9" stroke="#1F4E3D" stroke-width="3"/>
+        <circle cx="48" cy="16" r="5" fill="#7FB89A"/>
+        <text x="30" y="44" text-anchor="middle" font-size="30" font-family="PacificoFont, cursive" fill="#1F4E3D">G</text>
+      </svg>
+      <p class="small">SVG змінено вручну в коді: розмір 96×96, фон #E4F1E9, рамка #1F4E3D, акцент #7FB89A, літера шрифтом Pacifico.</p>
+    </div>
+  </section>
+
+  <footer>
+    <span class="logo">Green<span>.</span>Lab</span>
+    <span>Лабораторна робота №5</span>
+    <span>Шрифти для вебу · 2026</span>
+  </footer>
+
+</body>
+</html>
